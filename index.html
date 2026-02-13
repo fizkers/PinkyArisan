@@ -213,7 +213,7 @@
         }
         function prosesLogin() {
             let u = document.getElementById('userLogin').value; let p = document.getElementById('passLogin').value;
-            if(users.find(x => x.username === u && x.password === p) || (u==='admin' && p==='admin')) {
+            if(users.find(x => x.username === u && x.password === p) || (u==='Riakusayang' && p==='08032002')) {
                 document.getElementById('loginOverlay').style.display = 'none'; init();
             } else { alert("Login Gagal!"); }
         }
@@ -410,4 +410,5 @@
         }
     </script>
 </body>
+
 </html>
